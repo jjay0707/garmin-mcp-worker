@@ -2,7 +2,7 @@
 
 **Ask Claude about your own Garmin data — from your phone or your desktop.**
 
-A read-only remote [MCP](https://modelcontextprotocol.io) server that connects Claude (or any MCP client with remote OAuth support) to your Garmin Connect account through Garmin's **official Personal API**. It runs on **Cloudflare Workers**' free tier and signs you in with OAuth, so it works in the Claude mobile app, not just on a desktop.
+A read-only remote [MCP](https://modelcontextprotocol.io) server that connects Claude (or any MCP client with remote OAuth support) to your Garmin Connect account through Garmin's **official Personal API**. It runs on **Cloudflare Workers**' free tier and signs you in with OAuth, so it works in the Claude mobile app, not just on a desktop. 
 
 [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/wesleysui/garmin-mcp-worker)
 [![CI](https://github.com/wesleysui/garmin-mcp-worker/actions/workflows/ci.yml/badge.svg)](https://github.com/wesleysui/garmin-mcp-worker/actions/workflows/ci.yml)
